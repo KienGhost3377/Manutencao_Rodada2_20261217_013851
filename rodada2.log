@@ -1,0 +1,16 @@
+﻿[01:38:51] INICIO: segunda rodada de manutencao.
+[01:38:51] Pasta de backup/log: C:\Users\perob\Desktop\Manutencao_Rodada2_20261217_013851
+[01:38:51] PROTECOES: Raw Accel, Process Lasso, AMD, Riot/Vanguard, jogos e arquivos pessoais nao serao removidos ou alterados.
+[01:38:51] O HD Samsung nao sera formatado, reparado, desfragmentado nem tera arquivos apagados.
+[01:38:53] Backup do registro: HKCU\Software\Microsoft\Windows\CurrentVersion\Run
+[01:38:53] Backup do registro: HKLM\Software\Microsoft\Windows\CurrentVersion\Run
+[01:38:53] Backup do registro: HKLM\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Run
+[01:39:04] Ponto de restauracao criado.
+[01:39:07] Tarefa residual removida: \DB Bigupgrade Task (One Time)
+[01:39:09] Tarefa residual removida: \IObit XM2026Sale (One-time)
+[01:39:09] Daemon Update Assistant Service confirmado como parado/desativado. Arquivos preservados.
+[01:39:10] Temporarios em C:\Users\perob\AppData\Local\Temp : itens removidos=6; bloqueados/sem permissao=16
+[01:39:10] Temporarios em C:\Windows\Temp : itens removidos=1; bloqueados/sem permissao=1
+[01:39:10] Executando DISM StartComponentCleanup. Pode demorar alguns minutos.
+[01:43:20] DISM StartComponentCleanup finalizado. Codigo de saida: 0
+[01:43:22] FIM da segunda rodada. Nenhum reinicio automatico sera feito.

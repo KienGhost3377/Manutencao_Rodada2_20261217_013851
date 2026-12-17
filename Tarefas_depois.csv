@@ -1,0 +1,241 @@
+﻿"TaskName","TaskPath","State","Author"
+"AMDInstallLauncher","\","Ready","Advanced Micro Devices"
+"AMDLinkUpdate","\","Ready","Advanced Micro Devices"
+"CreateExplorerShellUnelevatedTask","\","Ready","ExplorerShellUnelevated"
+"FreeDownloadManagerHelperService","\","Disabled",
+"Intelligent StandbyList Cleaner","\","Disabled",
+"LimparMemoria","\","Disabled","DESKTOP-D0EKIB8\perob"
+"MicrosoftEdgeUpdateTaskMachineCore","\","Ready",
+"MicrosoftEdgeUpdateTaskMachineUA","\","Ready",
+"ModifyLinkUpdate","\","Disabled","Advanced Micro Devices"
+"OneDrive Reporting Task-S-1-5-21-2638671222-2089129977-3432875455-1001","\","Ready","Microsoft Corporation"
+"OneDrive Standalone Update Task-S-1-5-21-2638671222-2089129977-3432875455-1001","\","Ready","Microsoft Corporation"
+"OneDrive Startup Task-S-1-5-21-2638671222-2089129977-3432875455-1001","\","Ready","Microsoft Corporation"
+"Process Lasso Core Engine Only","\","Disabled","Bitsum LLC"
+"Process Lasso Management Console (GUI)","\","Disabled","Bitsum LLC"
+"Session agent for Process Lasso","\","Disabled","Bitsum LLC"
+"StartCN","\","Ready","Advanced Micro Devices"
+"StartDVR","\","Disabled","Advanced Micro Devices"
+"S-1-5-21-2638671222-2089129977-3432875455-1001","\Agent Activation Runtime\","Disabled","Microsoft Corporation"
+"GoogleUpdaterTaskSystem160.0.8193.0{7DB8EC23-A1A3-41C6-B74D-CE22D7A03C2F}","\GoogleSystem\GoogleUpdater\","Ready","NT AUTHORITY\SYSTEM"
+"RunPlatformExperienceHelper_Daily","\GoogleUserPEH\","Ready","DESKTOP-D0EKIB8\perob"
+"RunPlatformExperienceHelper_Metrics","\GoogleUserPEH\","Ready","DESKTOP-D0EKIB8\perob"
+".NET Framework NGEN v4.0.30319","\Microsoft\Windows\.NET Framework\","Ready",
+".NET Framework NGEN v4.0.30319 64","\Microsoft\Windows\.NET Framework\","Ready",
+".NET Framework NGEN v4.0.30319 64 Critical","\Microsoft\Windows\.NET Framework\","Queued",
+".NET Framework NGEN v4.0.30319 Critical","\Microsoft\Windows\.NET Framework\","Queued",
+"AD RMS Rights Policy Template Management (Automated)","\Microsoft\Windows\Active Directory Rights Management Services Client\","Disabled","Microsoft Corporation"
+"AD RMS Rights Policy Template Management (Manual)","\Microsoft\Windows\Active Directory Rights Management Services Client\","Ready","Microsoft Corporation"
+"EDP Policy Manager","\Microsoft\Windows\AppID\","Ready","Microsoft Corporation"
+"PolicyConverter","\Microsoft\Windows\AppID\","Disabled","Microsoft Corporation"
+"VerifiedPublisherCertStoreCheck","\Microsoft\Windows\AppID\","Disabled","Microsoft Corporation"
+"MareBackup","\Microsoft\Windows\Application Experience\","Ready","$(@%SystemRoot%\system32\invagent.dll,-701)"
+"Microsoft Compatibility Appraiser","\Microsoft\Windows\Application Experience\","Disabled","$(@%SystemRoot%\system32\compattelrunner.exe,-501)"
+"PcaPatchDbTask","\Microsoft\Windows\Application Experience\","Disabled","Microsoft Corporation"
+"PcaWallpaperAppDetect","\Microsoft\Windows\Application Experience\","Ready","Microsoft Corporation"
+"ProgramDataUpdater","\Microsoft\Windows\Application Experience\","Disabled","$(@%SystemRoot%\system32\invagent.dll,-701)"
+"StartupAppTask","\Microsoft\Windows\Application Experience\","Disabled","Microsoft Corporation"
+"appuriverifierdaily","\Microsoft\Windows\ApplicationData\","Queued","Microsoft Corporation"
+"appuriverifierinstall","\Microsoft\Windows\ApplicationData\","Ready","Microsoft Corporation"
+"CleanupTemporaryState","\Microsoft\Windows\ApplicationData\","Ready","Microsoft Corporation"
+"DsSvcCleanup","\Microsoft\Windows\ApplicationData\","Ready","Microsoft Corporation"
+"Backup","\Microsoft\Windows\AppListBackup\","Ready","$(@%SystemRoot%\system32\AppListBackupLauncher.dll,-600)"
+"BackupNonMaintenance","\Microsoft\Windows\AppListBackup\","Ready","$(@%SystemRoot%\system32\AppListBackupLauncher.dll,-600)"
+"Pre-staged app cleanup","\Microsoft\Windows\AppxDeploymentClient\","Disabled",
+"UCPD velocity","\Microsoft\Windows\AppxDeploymentClient\","Ready",
+"Proxy","\Microsoft\Windows\Autochk\","Disabled","Microsoft Corporation"
+"BitLocker Encrypt All Drives","\Microsoft\Windows\BitLocker\","Ready",
+"BitLocker MDM policy Refresh","\Microsoft\Windows\BitLocker\","Ready",
+"UninstallDeviceTask","\Microsoft\Windows\Bluetooth\","Ready","Microsoft"
+"BgTaskRegistrationMaintenanceTask","\Microsoft\Windows\BrokerInfrastructure\","Ready","Microsoft Corporation"
+"AikCertEnrollTask","\Microsoft\Windows\CertificateServicesClient\","Ready","Microsoft Corporation"
+"CryptoPolicyTask","\Microsoft\Windows\CertificateServicesClient\","Ready","Microsoft Corporation"
+"KeyPreGenTask","\Microsoft\Windows\CertificateServicesClient\","Ready","Microsoft Corporation"
+"SystemTask","\Microsoft\Windows\CertificateServicesClient\","Ready","Microsoft Corporation"
+"UserTask","\Microsoft\Windows\CertificateServicesClient\","Ready","Microsoft Corporation"
+"UserTask-Roam","\Microsoft\Windows\CertificateServicesClient\","Ready","Microsoft Corporation"
+"ProactiveScan","\Microsoft\Windows\Chkdsk\","Ready","Microsoft Corporation"
+"SyspartRepair","\Microsoft\Windows\Chkdsk\","Ready",
+"ClipESU","\Microsoft\Windows\Clip\","Ready","Microsoft Corporation"
+"ClipESUConsumer","\Microsoft\Windows\Clip\","Ready","Microsoft Corporation"
+"ClipESUConsumerProcessECUpdate","\Microsoft\Windows\Clip\","Ready","Microsoft Corporation"
+"ClipEsuConsumerProcessPreOrder","\Microsoft\Windows\Clip\","Ready","Microsoft Corporation"
+"ClipEsuConsumerProcessRefund","\Microsoft\Windows\Clip\","Ready","Microsoft Corporation"
+"EnableClipESU","\Microsoft\Windows\Clip\","Ready","Microsoft Corporation"
+"License Validation","\Microsoft\Windows\Clip\","Disabled","Microsoft Corporation"
+"LicenseImdsIntegration","\Microsoft\Windows\Clip\","Disabled","$(@%SystemRoot%\system32\fclip.exe,-100)"
+"CreateObjectTask","\Microsoft\Windows\CloudExperienceHost\","Disabled",
+"Backup","\Microsoft\Windows\CloudRestore\","Ready","Microsoft Corporation"
+"UnifiedConsentSyncTask","\Microsoft\Windows\ConsentUX\UnifiedConsent\","Ready","$(@%systemRoot%\system32\unifiedconsent.dll,-102)"
+"Consolidator","\Microsoft\Windows\Customer Experience Improvement Program\","Disabled","Microsoft Corporation"
+"UsbCeip","\Microsoft\Windows\Customer Experience Improvement Program\","Disabled","Microsoft Corporation"
+"Data Integrity Check And Scan","\Microsoft\Windows\Data Integrity Scan\","Ready","Microsoft Corporation"
+"Data Integrity Scan","\Microsoft\Windows\Data Integrity Scan\","Ready","Microsoft Corporation"
+"Data Integrity Scan for Crash Recovery","\Microsoft\Windows\Data Integrity Scan\","Ready","Microsoft Corporation"
+"ScheduledDefrag","\Microsoft\Windows\Defrag\","Ready","Microsoft Corporation"
+"Device","\Microsoft\Windows\Device Information\","Disabled",
+"Device User","\Microsoft\Windows\Device Information\","Disabled",
+"Metadata Refresh","\Microsoft\Windows\Device Setup\","Ready","Microsoft Corporation"
+"HandleCommand","\Microsoft\Windows\DeviceDirectoryClient\","Ready",
+"HandleWnsCommand","\Microsoft\Windows\DeviceDirectoryClient\","Ready",
+"IntegrityCheck","\Microsoft\Windows\DeviceDirectoryClient\","Disabled",
+"LocateCommandUserSession","\Microsoft\Windows\DeviceDirectoryClient\","Ready",
+"RegisterDeviceAccountChange","\Microsoft\Windows\DeviceDirectoryClient\","Disabled",
+"RegisterDeviceLocationRightsChange","\Microsoft\Windows\DeviceDirectoryClient\","Disabled",
+"RegisterDevicePeriodic24","\Microsoft\Windows\DeviceDirectoryClient\","Disabled",
+"RegisterDevicePolicyChange","\Microsoft\Windows\DeviceDirectoryClient\","Ready",
+"RegisterDeviceProtectionStateChanged","\Microsoft\Windows\DeviceDirectoryClient\","Ready",
+"RegisterDeviceSettingChange","\Microsoft\Windows\DeviceDirectoryClient\","Ready",
+"RegisterDeviceWnsFallback","\Microsoft\Windows\DeviceDirectoryClient\","Ready",
+"RegisterUserDevice","\Microsoft\Windows\DeviceDirectoryClient\","Disabled",
+"RecommendedTroubleshootingScanner","\Microsoft\Windows\Diagnosis\","Ready","Microsoft Corporation"
+"Scheduled","\Microsoft\Windows\Diagnosis\","Ready","Microsoft Corporation"
+"DirectXDatabaseUpdater","\Microsoft\Windows\DirectX\","Ready",
+"DXGIAdapterCache","\Microsoft\Windows\DirectX\","Ready",
+"SilentCleanup","\Microsoft\Windows\DiskCleanup\","Ready","Microsoft Corporation"
+"Microsoft-Windows-DiskDiagnosticDataCollector","\Microsoft\Windows\DiskDiagnostic\","Disabled","Microsoft Corporation"
+"Microsoft-Windows-DiskDiagnosticResolver","\Microsoft\Windows\DiskDiagnostic\","Disabled","Microsoft Corporation"
+"Diagnostics","\Microsoft\Windows\DiskFootprint\","Disabled",
+"StorageSense","\Microsoft\Windows\DiskFootprint\","Ready",
+"dusmtask","\Microsoft\Windows\DUSM\","Ready",
+"EDP App Launch Task","\Microsoft\Windows\EDP\","Ready",
+"EDP Auth Task","\Microsoft\Windows\EDP\","Ready",
+"EDP Inaccessible Credentials Task","\Microsoft\Windows\EDP\","Ready",
+"StorageCardEncryption Task","\Microsoft\Windows\EDP\","Ready",
+"ExploitGuard MDM policy Refresh","\Microsoft\Windows\ExploitGuard\","Ready","Microsoft Corporation"
+"DmClient","\Microsoft\Windows\Feedback\Siuf\","Disabled","Microsoft Windows Feedback"
+"DmClientOnScenarioDownload","\Microsoft\Windows\Feedback\Siuf\","Disabled","Microsoft Windows Feedback"
+"Property Definition Sync","\Microsoft\Windows\File Classification Infrastructure\","Disabled","Microsoft Corporation"
+"File History (maintenance mode)","\Microsoft\Windows\FileHistory\","Disabled","Microsoft Corporation"
+"ReconcileFeatures","\Microsoft\Windows\Flighting\FeatureConfig\","Ready","Microsoft Corporation"
+"UsageDataFlushing","\Microsoft\Windows\Flighting\FeatureConfig\","Ready","Microsoft Corporation"
+"UsageDataReporting","\Microsoft\Windows\Flighting\FeatureConfig\","Queued","Microsoft Corporation"
+"RefreshCache","\Microsoft\Windows\Flighting\OneSettings\","Ready","Microsoft Corporation"
+"FODCleanupTask","\Microsoft\Windows\HelloFace\","Disabled",
+"LocalUserSyncDataAvailable","\Microsoft\Windows\Input\","Ready",
+"MouseSyncDataAvailable","\Microsoft\Windows\Input\","Ready",
+"PenSyncDataAvailable","\Microsoft\Windows\Input\","Ready",
+"TouchpadSyncDataAvailable","\Microsoft\Windows\Input\","Ready",
+"ScanForUpdates","\Microsoft\Windows\InstallService\","Ready",
+"ScanForUpdatesAsUser","\Microsoft\Windows\InstallService\","Ready",
+"SmartRetry","\Microsoft\Windows\InstallService\","Ready",
+"WakeUpAndContinueUpdates","\Microsoft\Windows\InstallService\","Disabled",
+"WakeUpAndScanForUpdates","\Microsoft\Windows\InstallService\","Disabled",
+"Synchronize Language Settings","\Microsoft\Windows\International\","Ready","Microsoft Corporation"
+"Installation","\Microsoft\Windows\LanguageComponentsInstaller\","Ready","Microsoft Corporation"
+"ReconcileLanguageResources","\Microsoft\Windows\LanguageComponentsInstaller\","Ready","Microsoft Corporation"
+"Uninstallation","\Microsoft\Windows\LanguageComponentsInstaller\","Disabled","Microsoft Corporation"
+"TempSignedLicenseExchange","\Microsoft\Windows\License Manager\","Ready","Microsoft Corporation"
+"Notifications","\Microsoft\Windows\Location\","Ready",
+"WindowsActionDialog","\Microsoft\Windows\Location\","Ready",
+"WinSAT","\Microsoft\Windows\Maintenance\","Disabled","Microsoft"
+"DetectHardwareChange","\Microsoft\Windows\Management\Autopilot\","Disabled","$(@%SystemRoot%\system32\Autopilot.dll,-600)"
+"RemediateHardwareChange","\Microsoft\Windows\Management\Autopilot\","Disabled","$(@%SystemRoot%\system32\Autopilot.dll,-600)"
+"Cellular","\Microsoft\Windows\Management\Provisioning\","Ready",
+"Logon","\Microsoft\Windows\Management\Provisioning\","Ready",
+"Retry","\Microsoft\Windows\Management\Provisioning\","Disabled",
+"RunOnReboot","\Microsoft\Windows\Management\Provisioning\","Disabled",
+"MapsToastTask","\Microsoft\Windows\Maps\","Ready","Microsoft Corporation"
+"MapsUpdateTask","\Microsoft\Windows\Maps\","Disabled","Microsoft Corporation"
+"ProcessMemoryDiagnosticEvents","\Microsoft\Windows\MemoryDiagnostic\","Ready","Microsoft Corporation"
+"RunFullMemoryDiagnostic","\Microsoft\Windows\MemoryDiagnostic\","Disabled","Microsoft Corporation"
+"MNO Metadata Parser","\Microsoft\Windows\Mobile Broadband Accounts\","Ready","Microsoft"
+"LPRemove","\Microsoft\Windows\MUI\","Ready","Microsoft Corporation"
+"SystemSoundsService","\Microsoft\Windows\Multimedia\","Running",
+"GatherNetworkInfo","\Microsoft\Windows\NetTrace\","Disabled","Microsoft"
+"WiFiTask","\Microsoft\Windows\NlaSvc\","Ready","Microsoft Corporation"
+"Background Synchronization","\Microsoft\Windows\Offline Files\","Disabled","Microsoft Corporation"
+"Logon Synchronization","\Microsoft\Windows\Offline Files\","Disabled","Microsoft Corporation"
+"PCR Prediction Framework Firmware Update Task","\Microsoft\Windows\PCRPF\","Ready",
+"Secure-Boot-Update","\Microsoft\Windows\PI\","Ready","Microsoft Corporation"
+"Sqm-Tasks","\Microsoft\Windows\PI\","Disabled","Microsoft Corporation"
+"Device Install Group Policy","\Microsoft\Windows\Plug and Play\","Ready","Microsoft Corporation"
+"Device Install Reboot Required","\Microsoft\Windows\Plug and Play\","Ready","Microsoft Corporation"
+"Sysprep Generalize Drivers","\Microsoft\Windows\Plug and Play\","Ready","Microsoft Corporation"
+"AnalyzeSystem","\Microsoft\Windows\Power Efficiency Diagnostics\","Disabled","Microsoft Corporation"
+"EduPrintProv","\Microsoft\Windows\Printing\","Ready",
+"PrinterCleanupTask","\Microsoft\Windows\Printing\","Ready",
+"LoginCheck","\Microsoft\Windows\PushToInstall\","Ready",
+"Registration","\Microsoft\Windows\PushToInstall\","Ready",
+"MobilityManager","\Microsoft\Windows\Ras\","Ready","Microsoft Corporation"
+"VerifyWinRE","\Microsoft\Windows\RecoveryEnvironment\","Disabled","Microsoft Corporation"
+"RegIdleBackup","\Microsoft\Windows\Registry\","Ready","Microsoft Corporation"
+"RemoteAssistanceTask","\Microsoft\Windows\RemoteAssistance\","Ready","Microsoft"
+"StartComponentCleanup","\Microsoft\Windows\Servicing\","Ready",
+"BackgroundUploadTask","\Microsoft\Windows\SettingSync\","Ready",
+"NetworkStateChangeTask","\Microsoft\Windows\SettingSync\","Running",
+"Account Cleanup","\Microsoft\Windows\SharedPC\","Disabled",
+"CreateObjectTask","\Microsoft\Windows\Shell\","Ready","Microsoft Corporation"
+"FamilySafetyMonitor","\Microsoft\Windows\Shell\","Disabled","Microsoft Corporation"
+"FamilySafetyRefreshTask","\Microsoft\Windows\Shell\","Ready","Microsoft Corporation"
+"IndexerAutomaticMaintenance","\Microsoft\Windows\Shell\","Ready","Microsoft Corporation"
+"ThemesSyncedImageDownload","\Microsoft\Windows\Shell\","Ready","Microsoft Corporation"
+"UpdateUserPictureTask","\Microsoft\Windows\Shell\","Ready",
+"SvcRestartTask","\Microsoft\Windows\SoftwareProtectionPlatform\","Ready","Microsoft Corporation"
+"SvcRestartTaskLogon","\Microsoft\Windows\SoftwareProtectionPlatform\","Disabled","Microsoft Corporation"
+"SvcRestartTaskNetwork","\Microsoft\Windows\SoftwareProtectionPlatform\","Disabled","Microsoft Corporation"
+"SpaceAgentTask","\Microsoft\Windows\SpacePort\","Ready","Microsoft Corporation"
+"SpaceManagerTask","\Microsoft\Windows\SpacePort\","Ready","$(@%SystemRoot%\system32\spaceman.exe,-2)"
+"SpeechModelDownloadTask","\Microsoft\Windows\Speech\","Ready",
+"MaintenanceTasks","\Microsoft\Windows\StateRepository\","Ready","$(@%SystemRoot%\system32\Windows.StateRepositoryClient.dll,-600)"
+"Storage Tiers Management Initialization","\Microsoft\Windows\Storage Tiers Management\","Ready","Microsoft Corporation"
+"Storage Tiers Optimization","\Microsoft\Windows\Storage Tiers Management\","Disabled","Microsoft Corporation"
+"EnableLicenseAcquisition","\Microsoft\Windows\Subscription\","Ready","Microsoft Corporation"
+"LicenseAcquisition","\Microsoft\Windows\Subscription\","Disabled","Microsoft Corporation"
+"HybridDriveCachePrepopulate","\Microsoft\Windows\Sysmain\","Disabled","Microsoft Corporation"
+"HybridDriveCacheRebalance","\Microsoft\Windows\Sysmain\","Disabled","Microsoft Corporation"
+"ResPriStaticDbSync","\Microsoft\Windows\Sysmain\","Ready","Microsoft Corporation"
+"WsSwapAssessmentTask","\Microsoft\Windows\Sysmain\","Ready","Microsoft Corporation"
+"SR","\Microsoft\Windows\SystemRestore\","Ready","Microsoft Corporation"
+"Interactive","\Microsoft\Windows\Task Manager\","Ready","Microsoft Corporation"
+"MsCtfMonitor","\Microsoft\Windows\TextServicesFramework\","Ready",
+"ForceSynchronizeTime","\Microsoft\Windows\Time Synchronization\","Disabled","Microsoft Corporation"
+"SynchronizeTime","\Microsoft\Windows\Time Synchronization\","Disabled","Microsoft Corporation"
+"SynchronizeTimeZone","\Microsoft\Windows\Time Zone\","Ready","Microsoft Corporation"
+"Tpm-HASCertRetr","\Microsoft\Windows\TPM\","Ready","Microsoft Corporation"
+"Tpm-Maintenance","\Microsoft\Windows\TPM\","Ready","Microsoft Corporation"
+"RunUpdateNotificationMgr","\Microsoft\Windows\UNP\","Disabled",
+"MusUx_UpdateInterval","\Microsoft\Windows\UpdateOrchestrator\","Ready",
+"Reboot_AC","\Microsoft\Windows\UpdateOrchestrator\","Disabled",
+"Reboot_Battery","\Microsoft\Windows\UpdateOrchestrator\","Disabled",
+"Report policies","\Microsoft\Windows\UpdateOrchestrator\","Ready","Microsoft Corporation"
+"Schedule Maintenance Work","\Microsoft\Windows\UpdateOrchestrator\","Disabled",
+"Schedule Scan","\Microsoft\Windows\UpdateOrchestrator\","Ready",
+"Schedule Scan Static Task","\Microsoft\Windows\UpdateOrchestrator\","Ready","Microsoft Corporation"
+"Schedule Wake To Work","\Microsoft\Windows\UpdateOrchestrator\","Disabled",
+"Schedule Work","\Microsoft\Windows\UpdateOrchestrator\","Disabled",
+"Start Oobe Expedite Work","\Microsoft\Windows\UpdateOrchestrator\","Ready","Microsoft Corporation"
+"StartOobeAppsScanAfterUpdate","\Microsoft\Windows\UpdateOrchestrator\","Ready","Microsoft Corporation"
+"StartOobeAppsScan_LicenseAccepted","\Microsoft\Windows\UpdateOrchestrator\","Ready","Microsoft Corporation"
+"UpdateModelTask","\Microsoft\Windows\UpdateOrchestrator\","Ready","Microsoft Corporation"
+"USO_UxBroker","\Microsoft\Windows\UpdateOrchestrator\","Ready","Microsoft Corporation"
+"UPnPHostConfig","\Microsoft\Windows\UPnP\","Ready","Microsoft"
+"Usb-Notifications","\Microsoft\Windows\USB\","Ready","Microsoft Corporation"
+"HiveUploadTask","\Microsoft\Windows\User Profile Service\","Disabled","Microsoft Corporation"
+"MaintenanceWork","\Microsoft\Windows\WaaSMedic\","Disabled","Microsoft Corporation"
+"PerformRemediation","\Microsoft\Windows\WaaSMedic\","Ready","Microsoft Corporation"
+"WiFiTask","\Microsoft\Windows\WCM\","Ready","Microsoft Corporation"
+"ResolutionHost","\Microsoft\Windows\WDI\","Ready","Microsoft Corporation"
+"Windows Defender Cache Maintenance","\Microsoft\Windows\Windows Defender\","Ready",
+"Windows Defender Cleanup","\Microsoft\Windows\Windows Defender\","Queued",
+"Windows Defender Scheduled Scan","\Microsoft\Windows\Windows Defender\","Ready",
+"Windows Defender Verification","\Microsoft\Windows\Windows Defender\","Queued",
+"QueueReporting","\Microsoft\Windows\Windows Error Reporting\","Disabled","Microsoft Corporation"
+"BfeOnServiceStartTypeChange","\Microsoft\Windows\Windows Filtering Platform\","Ready","Microsoft Corporation"
+"UpdateLibrary","\Microsoft\Windows\Windows Media Sharing\","Ready","Microsoft Corporation"
+"Calibration Loader","\Microsoft\Windows\WindowsColorSystem\","Ready","Microsoft Corporation"
+"Refresh Group Policy Cache","\Microsoft\Windows\WindowsUpdate\","Ready","Microsoft Corporation."
+"Scheduled Start","\Microsoft\Windows\WindowsUpdate\","Ready","Microsoft Corporation."
+"PLUGScheduler","\Microsoft\Windows\WindowsUpdate\RUXIM\","Ready","Microsoft Corporation"
+"CacheTask","\Microsoft\Windows\Wininet\","Running","Microsoft"
+"CDSSync","\Microsoft\Windows\WlanSvc\","Ready",
+"WIM-Hash-Management","\Microsoft\Windows\WOF\","Ready","Microsoft Corporation"
+"WIM-Hash-Validation","\Microsoft\Windows\WOF\","Ready","Microsoft Corporation"
+"Work Folders Logon Synchronization","\Microsoft\Windows\Work Folders\","Ready","Microsoft Corporation"
+"Work Folders Maintenance Work","\Microsoft\Windows\Work Folders\","Ready","Microsoft Corporation"
+"Automatic-Device-Join","\Microsoft\Windows\Workplace Join\","Disabled",
+"Device-Sync","\Microsoft\Windows\Workplace Join\","Disabled","Microsoft Corporation"
+"Recovery-Check","\Microsoft\Windows\Workplace Join\","Disabled",
+"NotificationTask","\Microsoft\Windows\WwanSvc\","Ready","Microsoft Corporation"
+"OobeDiscovery","\Microsoft\Windows\WwanSvc\","Ready",
+"XblGameSaveTask","\Microsoft\XblGameSave\","Disabled","Microsoft"
